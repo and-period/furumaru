@@ -9,7 +9,7 @@ importers:
   .:
     devDependencies:
       '@aws-sdk/client-medialive':
-        specifier: ^3.1177.0
+        specifier: 3.1177.0
         version: 3.1177.0
       serverless-step-functions:
         specifier: 3.31.2
